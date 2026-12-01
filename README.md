@@ -2,37 +2,37 @@
   <img src="https://i.postimg.cc/DyqKStwP/IMG-20260410-WA0057.png" width="300" height="300" alt="TOM-PRIME-X-BOT">
 </p>
 
-<h1 align="center">✨ 𝐓𝐎𝐌-𝐏𝐑𝐈𝐌𝐄-𝐗-𝐁𝐎𝐓 ✨</h1>
+<h1 align="center">✨ BABU MD BOT ✨</h1>
 
 <p align="center">
-  <a href="https://github.com/TOM-PRIME-X/TOM-PRIME-X-BOT/stargazers"><img src="https://img.shields.io/github/stars/TOM-PRIME-X/TOM-PRIME-X-BOT?color=blue&style=for-the-badge" alt="Stars"></a>
-  <a href="https://github.com/TOM-PRIME-X/TOM-PRIME-X-BOT/network/members"><img src="https://img.shields.io/github/forks/TOM-PRIME-X/TOM-PRIME-X-BOT?color=cyan&style=for-the-badge" alt="Forks"></a>
+  <a href="https://github.com/BABU MD BOT/BABU MD BOT/stargazers"><img src="https://img.shields.io/github/stars/BABU MD BOT/BABU MD BOT?color=blue&style=for-the-badge" alt="Stars"></a>
+  <a href="https://github.com/BABU MD BOT-BABU MD BOT/network/members"><img src="https://img.shields.io/github/forks/BABU MD BOT/BABU MD BOT?color=cyan&style=for-the-badge" alt="Forks"></a>
   <a href="https://youtube.com/@saycotom?si=qwesTStsDFouNtuA"><img src="https://img.shields.io/badge/YouTube-red?style=for-the-badge&logo=youtube" alt="YouTube"></a>
   <a href="https://whatsapp.com/channel/0029Vb7clzdJENxtbn1shb0I"><img src="https://img.shields.io/badge/Channel-green?style=for-the-badge&logo=whatsapp" alt="WhatsApp"></a>
 </p>
 
 <p align="center">
-  <b>TOM-PRIME-X-BOT</b> is a highly stable, multi-functional, and high-performance WhatsApp bot developed to make your digital life easier and more stylish. Built with Node.js and Baileys.
+  <b>BABU MD BOT</b> is a highly stable, multi-functional, and high-performance WhatsApp bot developed to make your digital life easier and more stylish. Built with Node.js and Baileys.
 </p>
 
 ---
 
 ### 🚀 **𝐐𝐮𝐢𝐜𝐤 𝐂𝐨𝐧𝐧𝐞𝐜𝐭**
-* **Developer:** Tom Prime X
+* **Developer:** BABU MD BOT
 * **Location:** Dhaka, Bangladesh 
-* **GitHub:** [TOM-PRIME-X](https://github.com/TOM-PRIME-X/TOM-PRIME-X-BOT)
-* **YouTube:** [@saycotom](https://youtube.com/@saycotom?si=qwesTStsDFouNtuA)
-* **WhatsApp:** [Official Channel](https://whatsapp.com/channel/0029Vb7clzdJENxtbn1shb0I)
+* **GitHub:** [BABU MD BOT](https://github.com/BABU-MD-BOT/BABU-MD-BOT)
+* **YouTube:** [@saycotom](https://www.youtube.com/@cartoonclub_8768)
+* **WhatsApp:** [Official Channel](https://whatsapp.com/channel/0029VbE8vbc1CYoQCBn5fV1T)
 
 ---
 
 ### ⚙️ **𝐃𝐄𝐏𝐋𝐎𝐘𝐌𝐄𝐍𝐓 𝐎𝐏𝐓𝐈𝐎𝐍𝐒**
 | Platform | Deployment Link |
 | :--- | :--- |
-| 🚀 **HEROKU** | [![Deploy](https://www.herokube.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/TOM-PRIME-X/TOM-PRIME-X-BOT) |
-| ☁️ **KOYEB** | [![Deploy to Koyeb](https://www.koyeb.com/static/images/deploy/button.svg)](https://app.koyeb.com/deploy?type=git&repository=https://github.com/TOM-PRIME-X/TOM-PRIME-X-BOT&branch=main&name=tom-prime-x) |
-| 🌿 **REPLIT** | [![Deploy to Replit](https://binbashfr.github.io/deploy-buttons/buttons/replit.svg)](https://replit.com/github/TOM-PRIME-X/TOM-PRIME-X-BOT) |
-| 🚆 **RAILWAY** | [![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/template/deploy?library=https://github.com/TOM-PRIME-X/TOM-PRIME-X-BOT) |
+| 🚀 **HEROKU** | [![Deploy](https://www.herokube.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/BABU-MD-BOT/BABU-MD-BOT) |
+| ☁️ **KOYEB** | [![Deploy to Koyeb](https://www.koyeb.com/static/images/deploy/button.svg)](https://app.koyeb.com/deploy?type=git&repository=https://github.com/BABU-MD-BOT/BABU-MD-BOT&branch=main&name=tom-prime-x) |
+| 🌿 **REPLIT** | [![Deploy to Replit](https://binbashfr.github.io/deploy-buttons/buttons/replit.svg)](https://replit.com/github/BABU-MD-BOT/BABU-MD-BOT) |
+| 🚆 **RAILWAY** | [![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/template/deploy?library=https://github.com/BABU-MD-BOT/BABU-MD-BOT) |
 | ⚡ **RENDER** | [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/TOM-PRIME-X/TOM-PRIME-X-BOT) |
 
 ---
@@ -60,6 +60,6 @@
 2. **Go to setting.js or Config**
 3. **Set Environment Variables:**
    ```env
-   BOT_NAME     = 𝐓𝐎𝐌 𝐏𝐑𝐈𝐌𝐄 𝐗 𝐁𝐎𝐓
-   BOT_OWNER    = 𝐏𝐑𝐎𝐅𝐄𝐒𝐒𝐎𝐑 𝐓𝐎𝐌 𝐗
-   OWNER_NUMBER = "880**********"
+   BOT_NAME     = BABU-MD-BOT
+   BOT_OWNER    = 亗 𝘽𝘼𝘽𝙐 亗
+   OWNER_NUMBER = "919735301561"
